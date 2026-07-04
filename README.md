@@ -1,5 +1,16 @@
 # They-exposed-me-but-he-isn-t-telling-you-the-truth
 
+
+
+
+https://github.com/Vzko7u3x/cynx-kairo-vexor-leak-and-expose
+
+
+# HERE ALL PROOF EVERYONE HE SKID.
+
+
+
+
 Cynx made a repo about me, but he isn't telling you the whole story because he's lying; he doesn't show everything and tries to make it look like I'm running a scam with my backend—which is apparently "Reload Backend." I had no idea Reload Backend was written in TS, lol.
 
 
